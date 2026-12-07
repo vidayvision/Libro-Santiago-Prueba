@@ -80,15 +80,15 @@ for(let i=s+4;i<=Math.min(s+9,n);i++){if(i==n||/[.!?]["”’)]*\s*$/.test(vs[i-
 out.push([s,e]);s=e+1}
 if(out.length>1){const l=out[out.length-1],q=out[out.length-2];if(l[1]-l[0]<2&&l[1]-q[0]<12){q[1]=l[1];out.pop()}}
 return out}
-function top(){scrollTo(0,0)}
-function ins(){view="intro";draw();top()}
-function lib(){view="lib";draw();top()}
-function ok(){const f=!st.seen;st.seen=1;view=f?"lib":"study";sv();draw();top()}
-function pick(i){bk=i;si=0;cp=1;gb=0;tb=0;view="study";draw();top()}
-function go(i){si=i;tb=0;draw();top()}
-function chap(c){cp=+c;gb=0;tb=0;draw();top()}
-function blk(i){gb=i;tb=0;draw();top()}
-function tab(i){tb=i;draw();top()}
+function up(){scrollTo(0,0)}
+function ins(){view="intro";draw();up()}
+function lib(){view="lib";draw();up()}
+function ok(){const f=!st.seen;st.seen=1;view=f?"lib":"study";sv();draw();up()}
+function pick(i){bk=i;si=0;cp=1;gb=0;tb=0;view="study";draw();up()}
+function go(i){si=i;tb=0;draw();up()}
+function chap(c){cp=+c;gb=0;tb=0;draw();up()}
+function blk(i){gb=i;tb=0;draw();up()}
+function tab(i){tb=i;draw();up()}
 function mk(k){st[k]=!st[k];sv();draw()}
 function dd(i){const k=ck+"d";let a=st[k]||[];a=a.includes(i)?a.filter(x=>x!=i):[...a,i];p(k,a);draw()}
 function nx(){if(bk==58){if(si<S.length-1)go(si+1);else pick(59)}else{const bl=blocks(bk,cp);if(gb<bl.length-1)blk(gb+1);else if(cp<B[bk][1].length)chap(cp+1);else if(bk<65)pick(bk+1)}}
